@@ -1,0 +1,34 @@
+# Projeto de Migração: Infraestrutura de Farmácia para a Nuvem
+
+Este projeto apresenta um plano estratégico para a migração da infraestrutura de TI de uma farmácia do modelo local (on-premises) para o modelo de computação em nuvem (cloud computing).
+
+## Processo de Migração
+
+A migração foi estruturada em quatro fases principais para garantir a continuidade das operações e a segurança dos dados:
+
+1. **Inventário de Sistemas:** Mapeamento do software de PDV (Ponto de Venda), sistemas de controle de medicamentos controlados (SNGPC) e gestão de estoque.
+2. **Seleção de Provedor:** Escolha de uma plataforma (como AWS, Azure ou Google Cloud) ou de um software de gestão farmacêutica no modelo SaaS (Software as a Service).
+3. **Migração de Dados:** Transferência segura e criptografada do banco de dados de clientes, histórico de receitas e saldos de inventário.
+4. **Infraestrutura de Conectividade:** Implantação de links de internet redundantes para garantir que o sistema permaneça operacional sem interrupções.
+
+---
+
+## Impacto Econômico
+
+Abaixo estão os três principais benefícios financeiros gerados pela adoção da nuvem neste cenário:
+
+### 1. Substituição de CapEx por OpEx
+A farmácia elimina o investimento inicial elevado em servidores, nobreaks e infraestrutura física (CapEx). O modelo de nuvem permite o pagamento sob demanda (OpEx), transformando custos fixos de hardware em custos operacionais variáveis e previsíveis.
+
+### 2. Redução de Custos com Manutenção e Segurança
+A utilização da nuvem elimina gastos com manutenção técnica de hardware, refrigeração de salas de servidores e processos manuais de backup. A segurança de dados passa a ser de responsabilidade do provedor, reduzindo riscos financeiros relacionados a perdas de informações ou ataques cibernéticos.
+
+### 3. Eficiência Logística e de Capital de Giro
+Com dados integrados em tempo real, a gestão do estoque torna-se mais precisa. Isso evita a imobilização de capital em produtos de baixa rotatividade e reduz perdas por vencimento de medicamentos, otimizando o fluxo de caixa da empresa.
+
+---
+
+## Tecnologias Sugeridas
+* **Armazenamento:** Cloud Storage
+* **Banco de Dados:** Banco de dados relacional gerenciado
+* **Conformidade:** Alinhamento com as diretrizes da LGPD para dados sensíveis
